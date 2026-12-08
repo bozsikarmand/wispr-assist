@@ -1,0 +1,5 @@
+numpy
+SoundCard
+python-uinput
+openwakeword
+onnxruntime
