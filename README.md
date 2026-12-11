@@ -37,7 +37,9 @@ Decisions and reasons:
 ## Setup
 
 ```bash
+git clone https://github.com/bozsikarmand/wispr-assist ~/Projects/wispr-assist && cd ~/Projects/wispr-assist
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+mkdir -p ~/.config/systemd/user
 cp wispr-assist.service ~/.config/systemd/user/ && systemctl --user daemon-reload
 systemctl --user start wispr-assist          # stop: systemctl --user stop wispr-assist
 journalctl --user -u wispr-assist -f         # log

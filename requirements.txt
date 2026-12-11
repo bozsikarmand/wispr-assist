@@ -1,5 +1,5 @@
 numpy
 SoundCard
 python-uinput
-openwakeword
+openwakeword==0.4.0
 onnxruntime

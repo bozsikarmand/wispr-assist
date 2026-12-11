@@ -390,7 +390,7 @@ def main():
     if node:
         ensure_wispr_watches(node)
     else:
-        log.error("a virtuális eszköz nem található a /dev/input-ben")
+        log.error("virtual input device not found in /dev/input")
     sm = StateMachine(keys=keys)
     signal.signal(signal.SIGINT, lambda *_: sys.exit(0))
     signal.signal(signal.SIGTERM, lambda *_: sys.exit(0))
